@@ -1,0 +1,192 @@
+
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+:root{
+    --Gradian-N2:linear-gradient(70deg, #90F 10.04%, #FF0F87 51.6%, #FF781F 77.23%);
+    --bs-font-family: "DM Sans", sans-serif;
+    --Constant-Black: #0E0E10;
+    --offcanvas-width:270px;
+    --top-navbar-height:56px;
+
+
+}
+body {
+    margin: 0;
+    font-family: var(--bs-font-family);
+  }
+
+  .manage{
+    padding: 20px;
+  }
+
+
+.login-left{
+    background: url("../img/login-bg.png") no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.login-left p{
+    padding: 80px;
+    color: #fff;
+    width: 340px;
+}
+
+.login-right{
+    padding:80px 20%;
+}
+.login-right .login-header{
+    padding-top:40px;
+}
+.login-right .login-header h6{
+    font-size:28px;
+    font-weight: 700;
+}
+.login-right .login-header p{
+    font-family: var(--bs-font-family);
+    font-size:16px;
+
+}
+/* .login-options {
+    display: flex; 
+    gap: 20px; 
+    align-items: center; 
+    padding:10px 0px 30px 0px;
+}
+
+.form-check {
+    display: flex; 
+    align-items: center;
+}
+
+.form-check-label {
+    margin-left: 8px; 
+} */
+.table-bg{
+    background-color:  #074375 ;
+    
+}
+.table-bg tr th{
+    color: white;
+}
+
+.btn-black{
+    background-color: var(--Constant-Black);
+    width: 100%;
+    color:#fff;
+    font-weight: 700;
+}
+.btn-black:hover{
+    color:#fff;
+}
+.radio{
+    color: var(--Constant-Black);
+    font-weight: 700;
+}
+form a{
+     color:#FF6038;
+     text-align: center;
+     text-decoration: none;
+}
+
+.login-footer{
+    padding-top: 160px;
+}
+.forgot .logo{
+    padding:150px 0px 40px 0px;
+} 
+
+/****** Faculty Form ******/
+.box{
+    display: flex;
+   
+}
+.box label{
+
+    padding-left: 10px;
+    padding-right: 10px
+}
+.button{
+    padding-top: 30px;
+}
+.custom-row{
+    padding: 10px;
+}
+h1{
+    color: #074375;
+
+    font-weight: bold;
+}
+.btn-custom{
+    background-color: #074375 ;
+    color:#fff;
+    font-weight: 700;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.btn-custom:hover{
+    background-color: #000;
+    color: #fff;
+}
+footer{
+    background-color:  #074375;
+    padding: 10px;
+    margin-top: 30px;
+}
+footer .footer-text{
+    text-align: center;
+    color: #fff;
+    font-weight: 300;
+    text-transform: capitalize;
+}
+label{
+    font-weight: 700;
+}
+
+.right-sec{
+    padding:30px 50px;
+}
+/*****/
+.sidebar-nav{
+    width: var(--offcanvas-width);
+}
+
+@media screen and  (min-width:992px) {
+    body{
+        overflow: auto !important;
+    }
+    main{
+        margin-left: var(--offcanvas-width);
+    }
+    .offcanvas-backdrop::before {
+        background-color: rgba(0, 0, 0, 0.5); /* Adjust opacity for a translucent effect */
+        display: block; /* Ensure the backdrop is visible */
+    }
+    
+
+    .sidebar-nav{
+        transform: none;
+        visibility: visible !important;
+       top: var(--top-navbar-height);
+       height: calc(100%- var(--top-navbar-height));
+
+
+    }
+}
+
+.card1 {
+    background: linear-gradient(135deg, #DD0426, #FF6F61); /* Strong and attention-grabbing gradient */
+    color: white;
+}
+
+.card2 {
+    background: linear-gradient(135deg, #134174, #669BBC) ; /* Calm and professional gradient */
+    color: white;
+}
+
+.card3 {
+    background: linear-gradient(135deg, #FF781F, #FAA916);  /* Bright and energetic gradient */
+    color: white;
+}
+

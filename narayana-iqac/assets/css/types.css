@@ -1,0 +1,28 @@
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.left-navbar {
+    padding: 0;
+}
+
+.admin-menu {
+    height: 300px;
+}
+
+.footer-text {
+    padding: 10px 0;
+}
+footer{
+    background-color:  #074375;
+    padding: 10px;
+    margin-top: 30px;
+}
+footer .footer-text{
+    text-align: center;
+    color: #fff;
+    font-weight: 300;
+    text-transform: capitalize;
+}
